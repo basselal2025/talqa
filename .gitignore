@@ -1,0 +1,24 @@
+﻿# OS / Editor
+Thumbs.db
+.DS_Store
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs / temp
+*.log
+*.tmp
+*.cache
+
+# Local environment / secrets
+/includes/config.local.php
+.env
+.env.*
+!.env.example
+
+# Uploaded user files (keep folder structure)
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess

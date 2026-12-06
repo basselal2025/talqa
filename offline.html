@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>لا يوجد اتصال — طلقة</title>
+<meta name="theme-color" content="#08243f">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: grid; place-items: center;
+    font-family: "Cairo", "Tahoma", sans-serif; color: #0f2233;
+    background: radial-gradient(700px 420px at 100% 0%, rgba(15,181,165,.18), transparent 60%), #f4f7fa;
+    padding: 24px;
+  }
+  .card { max-width: 420px; text-align: center; background: #fff; border: 1px solid #e3ebf2; border-radius: 24px; padding: 38px 28px; box-shadow: 0 24px 60px rgba(8,36,63,.14); }
+  .logo { width: 64px; height: 64px; border-radius: 18px; margin: 0 auto 16px; display: grid; place-items: center; color: #fff; font-size: 32px; font-weight: 900; background: linear-gradient(145deg, #0fb5a5, #0a8f83); }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  p { font-size: 13px; line-height: 2; color: #647d90; margin: 0 0 20px; }
+  button { font: inherit; cursor: pointer; border: 0; border-radius: 12px; padding: 11px 22px; color: #fff; font-weight: 800; background: linear-gradient(135deg, #0fb5a5, #0f766e); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">ط</div>
+    <h1>لا يوجد اتصال بالإنترنت</h1>
+    <p>تحقّق من اتصالك ثم أعد المحاولة. طلقة ستعمل مباشرة بعد عودة الشبكة.</p>
+    <button type="button" onclick="location.reload()">إعادة المحاولة</button>
+  </div>
+</body>
+</html>

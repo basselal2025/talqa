@@ -1,0 +1,54 @@
+{
+  "name": "طلقة | TALQA — كل احتياجاتك في مكان واحد",
+  "short_name": "طلقة",
+  "description": "منصة يمنية للتسوق والخدمات والتوصيل: متاجر، مطاعم، صيدليات، سيارات، عقارات، إعلانات وتوصيل عبر خرائط جوجل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.php",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08243f",
+  "theme_color": "#08243f",
+  "categories": ["shopping", "food", "business", "travel"],
+  "icons": [
+    {
+      "src": "assets/img/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/img/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "اطلب توصيلاً",
+      "short_name": "توصيل",
+      "url": "./delivery.php",
+      "icons": [{ "src": "assets/img/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "طلباتي",
+      "short_name": "طلباتي",
+      "url": "./orders.php",
+      "icons": [{ "src": "assets/img/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "محفظتي",
+      "short_name": "المحفظة",
+      "url": "./wallet.php",
+      "icons": [{ "src": "assets/img/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}
